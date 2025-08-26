@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(101, 216, 224);
+    background-color: rgb(240, 254, 255);
     text-align: center;
     color: black;
     padding: 50px;
@@ -8,4 +8,7 @@ body{
 
 ul{
     text-align: left;
+}
+img{
+    width: 500px;
 }
